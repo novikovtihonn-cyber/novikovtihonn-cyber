@@ -1,37 +1,52 @@
-# Привет! Я Тихон Новиков 👋
+
+# Hi! I'm Tikhon Novikov 👋
+
 ### Junior Data Analyst | Python • SQL • Excel
 
-> Мне 28 лет. Я начинающий аналитик данных с фундаментальной технической и математической базой (4 курса бакалавриата по направлению **«Радиофизика»**). За плечами — практический опыт работы помощником системного администратора и в производственно-техническом отделе (ПТО), что научило меня работать с IT-инфраструктурой, большими объемами документации и таблицами.
->
-> 🎯 **Цель:** позиция **Junior Data Analyst**, где я смогу применять аналитические инструменты для поиска инсайтов и автоматизации отчетности.
+I'm an aspiring Data Analyst with a technical and mathematical background. I studied **Radio Physics** at the undergraduate level for four years, developing strong analytical thinking, mathematical reasoning, and problem-solving skills.
+
+My previous work experience includes assisting a system administrator and working in a technical department. These roles helped me develop practical IT skills, work with technical documentation, manage structured information, and handle large volumes of data.
+
+🎯 **Career Goal:** Seeking a Junior Data Analyst position where I can apply my analytical skills, uncover insights from data, automate reporting processes, and contribute to data-driven decision-making.
 
 ---
 
-### 🛠 Стек технологий и навыки
+### 🛠 Tech Stack & Tools
 
-| Направление | Инструменты и библиотеки |
+| Category | Tools & Technologies |
 | :--- | :--- |
-| **Языки и базы данных** | `Python` • `SQL` • `PostgreSQL` |
-| **Анализ и статистика** | `Pandas` • `NumPy` • `SciPy` |
-| **Визуализация** | `Matplotlib` • `Seaborn` • `Excel / Google Sheets` |
-| **Среда и инструменты** | `Jupyter Notebook` • `Git` • `GitHub` |
+| **Programming & Databases** | `Python` • `SQL` • `PostgreSQL` |
+| **Data Analysis & Statistics** | `Pandas` • `NumPy` • `SciPy` |
+| **Data Visualization** | `Matplotlib` • `Seaborn` • `Excel` • `Google Sheets` |
+| **Development Tools** | `Jupyter Notebook` • `Redash` • `Git` • `GitHub` |
 
 ---
 
-### 📊 Ключевые компетенции
+### 📊 Key Skills & Competencies
 
-* **Python:** предобработка и очистка данных (`Pandas`, `NumPy`), разведочный анализ (`EDA`), статистическая проверка гипотез (`SciPy`), визуализация (`Matplotlib`, `Seaborn`).
-* **SQL:** написание сложных запросов (`JOIN`, `CTE`, подзапросы, оконные функции), агрегация и фильтрация данных.
-* **Excel / Google Sheets:** сводные таблицы, `ВПР / XLOOKUP`, сложные формулы, условное форматирование, базовые дашборды.
-* **Технический бэкграунд:** понимание принципов работы сетей и баз данных, опыт администрирования ПО и технической поддержки.
-* **Языки:** Русский (родной), Английский — **B1 (Intermediate)** (свободно читаю техническую документацию).
+- **Python:** Data cleaning and preprocessing (`Pandas`, `NumPy`), Exploratory Data Analysis (`EDA`), statistical hypothesis testing (`SciPy`), and data visualization (`Matplotlib`, `Seaborn`).
+
+- **SQL:** Writing queries using `JOINs`, `CTEs`, subqueries, and window functions. Data aggregation, filtering, and manipulation in PostgreSQL.
+
+- **Excel / Google Sheets:** Pivot Tables, `VLOOKUP` / `XLOOKUP`, advanced formulas, conditional formatting, and basic dashboards.
+
+- **Data Visualization:** Creating charts, exploring datasets, and presenting analytical findings.
+
+- **Technical Background:** Understanding of computer networks and database fundamentals, experience with software administration and IT support.
 
 ---
 
-### 📫 Контакты для связи
+### 🌍 Languages
 
-**[Telegram](https://t.me/novikovtihonn_cyber)** &nbsp;•&nbsp;
-📧 **[Email](mailto:novikov.tihon.n@gmail.com)** &nbsp;•&nbsp;
-💻 **[GitHub](https://github.com/novikovtihonn-cyber)**
+- Russian — Native
+- English — B1 (Intermediate); comfortable reading technical documentation.
 
-* 📍 **Локация:** [Сербия/ Готов к удаленной работе]
+---
+
+### 📫 Contact Me
+
+- **Telegram:** [@novikovtihonn_cyber](https://t.me/novikovtihonn_cyber)
+- **Email:** [novikov.tihon.n@gmail.com](mailto:novikov.tihon.n@gmail.com)
+- **GitHub:** [novikovtihonn-cyber](https://github.com/novikovtihonn-cyber)
+
+📍 **Location:** Serbia | Open to Remote Opportunities
