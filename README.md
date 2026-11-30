@@ -1,50 +1,37 @@
-# Привет! Я Тихон 👋
+# Привет! Я Тихон Новиков 👋
 ### Junior Data Analyst | Python • SQL • Excel
 
-Мне 28 лет, я начинающий аналитик данных с фундаментальной технической и математической базой (4 курса бакалавриата по направлению «Радиофизика»). За плечами — практический опыт работы помощником системного администратора и в производственно-техническом отделе (ПТО), что научило меня работать с IT-инфраструктурой, большими объемами документации и таблицами.
-
-Сейчас я фокусируюсь на анализе данных, автоматизации отчетности и поиске инсайтов для бизнеса. Открыт к предложениям на позиции **Junior Data Analyst / Intern**.
+> Мне 28 лет. Я начинающий аналитик данных с фундаментальной технической и математической базой (4 курса бакалавриата по направлению **«Радиофизика»**). За плечами — практический опыт работы помощником системного администратора и в производственно-техническом отделе (ПТО), что научило меня работать с IT-инфраструктурой, большими объемами документации и таблицами.
+>
+> 🎯 **Цель:** позиция **Junior Data Analyst / Intern**, где я смогу применять аналитические инструменты для поиска инсайтов и автоматизации отчетности.
 
 ---
 
 ### 🛠 Стек технологий и навыки
 
-<p align="left">
-  <img src="https://githubusercontent.com" alt="Python" width="40" height="40"/>
-  &nbsp;&nbsp;
-  <img src="https://githubusercontent.com" alt="PostgreSQL" width="40" height="40"/>
-  &nbsp;&nbsp;
-  <img src="https://githubusercontent.com" alt="Pandas" width="40" height="40"/>
-  &nbsp;&nbsp;
-  <img src="https://githubusercontent.com" alt="NumPy" width="40" height="40"/>
-  &nbsp;&nbsp;
-  <img src="https://githubusercontent.com" alt="Matplotlib" width="40" height="40"/>
-  &nbsp;&nbsp;
-  <img src="https://githubusercontent.com" alt="Jupyter" width="40" height="40"/>
-  &nbsp;&nbsp;
-  <img src="https://githubusercontent.com" alt="Git" width="40" height="40"/>
-</p>
-
-* **Языки и БД:** `Python` • `SQL` • `PostgreSQL`
-* **Библиотеки:** `Pandas` • `NumPy` • `Matplotlib` • `Seaborn` • `SciPy`
-* **Инструменты:** `Excel / Google Sheets` • `Jupyter Notebook` • `Git`
+| Направление | Инструменты и библиотеки |
+| :--- | :--- |
+| **Языки и базы данных** | `Python` • `SQL` • `PostgreSQL` |
+| **Анализ и статистика** | `Pandas` • `NumPy` • `SciPy` |
+| **Визуализация** | `Matplotlib` • `Seaborn` • `Excel / Google Sheets` |
+| **Среда и инструменты** | `Jupyter Notebook` • `Git` • `GitHub` |
 
 ---
 
 ### 📊 Ключевые компетенции
 
-* **Python:** предобработка и очистка данных (Pandas, NumPy), разведочный анализ (EDA), статистическая проверка гипотез (SciPy), визуализация (Matplotlib, Seaborn).
-* **SQL:** написание сложных запросов (JOIN, CTE, подзапросы, оконные функции), агрегация и фильтрация данных.
-* **Excel / Google Sheets:** сводные таблицы, ВПР/XLOOKUP, сложные формулы, условное форматирование, базовые дашборды.
-* **Бэкграунд:** понимание принципов работы сетей и баз данных, опыт администрирования ПО и технической поддержки.
-* **Языки:** Русский (родной), Английский — **B1 (Intermediate)** (свободно читаю техническую документацию и статьи).
+* **Python:** предобработка и очистка данных (`Pandas`, `NumPy`), разведочный анализ (`EDA`), статистическая проверка гипотез (`SciPy`), визуализация (`Matplotlib`, `Seaborn`).
+* **SQL:** написание сложных запросов (`JOIN`, `CTE`, подзапросы, оконные функции), агрегация и фильтрация данных.
+* **Excel / Google Sheets:** сводные таблицы, `ВПР / XLOOKUP`, сложные формулы, условное форматирование, базовые дашборды.
+* **Технический бэкграунд:** понимание принципов работы сетей и баз данных, опыт администрирования ПО и технической поддержки.
+* **Языки:** Русский (родной), Английский — **B1 (Intermediate)** (свободно читаю техническую документацию).
 
 ---
 
 ### 📫 Контакты для связи
 
-[![Telegram](https://shields.io)]([https://t.me](https://t.me/novikovtihonn_cyber))
-[![Email](https://shields.io)](mailto:novikov.tihon.n@gmail.com)
-[![GitHub](https://shields.io)](https://github.com/novikovtihonn-cyber)
+**[Telegram](https://t.me/novikovtihonn_cyber)** &nbsp;•&nbsp;
+📧 **[Email](mailto:novikov.tihon.n@gmail.com)** &nbsp;•&nbsp;
+💻 **[GitHub](https://github.com/novikovtihonn-cyber)**
 
 * 📍 **Локация:** [Сербия/ Готов к удаленной работе]
