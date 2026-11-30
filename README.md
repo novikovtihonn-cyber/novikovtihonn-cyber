@@ -9,22 +9,25 @@
 
 ### 🛠 Стек технологий и навыки
 
-**Языки и базы данных:**
-![Python](https://shields.io)
-![SQL](https://shields.io)
-![PostgreSQL](https://shields.io)
+<p align="left">
+  <img src="https://githubusercontent.com" alt="Python" width="40" height="40"/>
+  &nbsp;&nbsp;
+  <img src="https://githubusercontent.com" alt="PostgreSQL" width="40" height="40"/>
+  &nbsp;&nbsp;
+  <img src="https://githubusercontent.com" alt="Pandas" width="40" height="40"/>
+  &nbsp;&nbsp;
+  <img src="https://githubusercontent.com" alt="NumPy" width="40" height="40"/>
+  &nbsp;&nbsp;
+  <img src="https://githubusercontent.com" alt="Matplotlib" width="40" height="40"/>
+  &nbsp;&nbsp;
+  <img src="https://githubusercontent.com" alt="Jupyter" width="40" height="40"/>
+  &nbsp;&nbsp;
+  <img src="https://githubusercontent.com" alt="Git" width="40" height="40"/>
+</p>
 
-**Библиотеки для анализа и визуализации:**
-![Pandas](https://shields.io)
-![NumPy](https://shields.io)
-![Matplotlib](https://shields.io)
-![Seaborn](https://shields.io)
-![SciPy](https://shields.io)
-
-**Инструменты и BI:**
-![Excel](https://shields.io)
-![Git](https://shields.io)
-![Jupyter](https://shields.io)
+* **Языки и БД:** `Python` • `SQL` • `PostgreSQL`
+* **Библиотеки:** `Pandas` • `NumPy` • `Matplotlib` • `Seaborn` • `SciPy`
+* **Инструменты:** `Excel / Google Sheets` • `Jupyter Notebook` • `Git`
 
 ---
 
@@ -38,23 +41,10 @@
 
 ---
 
-### 📈 Мои проекты
-
-*(Этот раздел будет пополняться по мере загрузки исследований в репозитории)*
-
-1. **[Название проекта 1]** — краткое описание (например: *Исследование поведения пользователей и проверка продуктовых гипотез на Python*).
-   * **Стек:** Python, Pandas, Seaborn, SciPy
-   * **Ссылка:** [Смотреть код](#)
-2. **[Название проекта 2]** — краткое описание (например: *SQL-аналитика продаж и расчет ключевых метрик удержания*).
-   * **Стек:** PostgreSQL, SQL
-   * **Ссылка:** [Смотреть код](#)
-
----
-
 ### 📫 Контакты для связи
 
-[![Telegram](https://shields.io)](https://t.me)
-[![Email](https://shields.io)](mailto:твоя_почта@gmail.com)
+[![Telegram](https://shields.io)]([https://t.me](https://t.me/novikovtihonn_cyber))
+[![Email](https://shields.io)](mailto:novikov.tihon.n@gmail.com)
 [![GitHub](https://shields.io)](https://github.com/novikovtihonn-cyber)
 
-* 📍 **Локация:** [Укажи город / Готов к удаленной работе или релокации]
+* 📍 **Локация:** [Сербия/ Готов к удаленной работе]
