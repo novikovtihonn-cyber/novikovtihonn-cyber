@@ -1,4 +1,3 @@
-
 # Hi! I'm Tikhon Novikov 👋
 
 ### Junior Data Analyst | Python • SQL • Excel
@@ -16,7 +15,7 @@ My previous work experience includes assisting a system administrator and workin
 | Category | Tools & Technologies |
 | :--- | :--- |
 | **Programming & Databases** | `Python` • `SQL` • `PostgreSQL` |
-| **Data Analysis & Statistics** | `Pandas` • `NumPy` • `SciPy` |
+| **Data Analysis** | `Pandas` • `NumPy` |
 | **Data Visualization** | `Matplotlib` • `Seaborn` • `Excel` • `Google Sheets` |
 | **Development Tools** | `Jupyter Notebook` • `Redash` • `Git` • `GitHub` |
 
@@ -24,22 +23,35 @@ My previous work experience includes assisting a system administrator and workin
 
 ### 📊 Key Skills & Competencies
 
-- **Python:** Data cleaning and preprocessing (`Pandas`, `NumPy`), Exploratory Data Analysis (`EDA`), statistical hypothesis testing (`SciPy`), and data visualization (`Matplotlib`, `Seaborn`).
+* **Data Analysis & Preprocessing:** Cleaning messy datasets, handling missing values, deduplication, and performing Exploratory Data Analysis (EDA).
+* **SQL & Relational Databases:** Writing analytical queries using `JOIN`s, `CTE`s, subqueries, and window functions for cohort and behavioral analysis.
+* **Product & Business Metrics:** Calculating and tracking DAU/MAU, return rates, customer segmentation, cumulative revenue (LTV), and service SLA metrics.
+* **Excel / Google Sheets:** Pivot Tables, `VLOOKUP` / `XLOOKUP`, advanced formulas, conditional formatting, and basic dashboards.
+* **Data Visualization:** Creating clear, readable charts and presenting analytical findings for business decisions.
+* **Technical Background:** Understanding of computer networks and database fundamentals, experience with software administration and IT support.
 
-- **SQL:** Writing queries using `JOINs`, `CTEs`, subqueries, and window functions. Data aggregation, filtering, and manipulation in PostgreSQL.
+---
 
-- **Excel / Google Sheets:** Pivot Tables, `VLOOKUP` / `XLOOKUP`, advanced formulas, conditional formatting, and basic dashboards.
+### 📂 Featured Projects
 
-- **Data Visualization:** Creating charts, exploring datasets, and presenting analytical findings.
+1. **[E-Commerce & Product Analytics: Advanced SQL Portfolio](https://github.com)**  
+   *PostgreSQL • Window Functions • CTEs • Sessionization*  
+   Analytical queries covering delivery SLA filtering, regional return-rate diagnostics, customer acquisition segmentation, cumulative LTV tracking, and 30-minute timeout user clickstream sessionization.
 
-- **Technical Background:** Understanding of computer networks and database fundamentals, experience with software administration and IT support.
+2. **[Retail Transactions & Ad-Hoc Anomaly Analysis](https://github.com)**  
+   *Python • Pandas • Seaborn • Data Debugging*  
+   E-commerce transaction cleaning, segmentation of high-frequency buyers (>80th percentile), and ad-hoc investigation of a timestamp aggregation error during an influencer marketing campaign evaluation.
+
+3. **[Peru Taxi Trips: Exploratory Data Analysis & Product Metrics](https://github.com)**  
+   *Python • Pandas • Matplotlib • Product Metrics*  
+   Merged fragmented operational trip logs, evaluated service quality ratings, investigated driver punctuality on pre-booked rides, and analyzed weekly seasonality alongside Monthly Active Users (MAU) growth.
 
 ---
 
 ### 🌍 Languages
 
-- Russian — Native
-- English — B1 (Intermediate); comfortable reading technical documentation.
+* **Russian** — Native
+* **English** — B1 (Intermediate); comfortable reading technical documentation and writing analytical reports.
 
 ---
 
@@ -49,4 +61,4 @@ My previous work experience includes assisting a system administrator and workin
 - **Email:** [novikov.tihon.n@gmail.com](mailto:novikov.tihon.n@gmail.com)
 - **GitHub:** [novikovtihonn-cyber](https://github.com/novikovtihonn-cyber)
 
-📍 **Location:** Serbia | Open to Remote Opportunities
+📍 **Location:** Serbia (`CET / UTC+1`) | **Open to Remote Opportunities**
