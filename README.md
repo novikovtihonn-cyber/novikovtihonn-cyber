@@ -34,23 +34,23 @@ My previous work experience includes assisting a system administrator and workin
 
 ### 📂 Featured Projects
 
-1. **[Wholesale Audio Equipment Sales: End-to-End Data Analysis](https://github.com)**  
+1. **[Wholesale Audio Equipment Sales: End-to-End Data Analysis]((https://github.com/novikovtihonn-cyber/Retail-transactions-and-anomaly-analysis))**  
    *Python • Pandas • OS • Seaborn • Business & Financial Metrics*  
    Built an automated multi-directory ETL pipeline, investigated a CRM outage causing a 47% duplicate order surge, converted USD catalog prices into RUB using daily FX rates, audited dead-stock brands, and evaluated sales manager KPIs.
 
-2. **[E-Commerce & Product Analytics: Advanced SQL Portfolio](https://github.com)**  
+2. **[E-Commerce & Product Analytics: Advanced SQL Portfolio](https://github.com/novikovtihonn-cyber/Ecommerce-and-product-sql-analytics)**  
    *PostgreSQL • Window Functions • CTEs • Sessionization*  
    Analytical queries covering delivery SLA filtering, regional return-rate diagnostics, customer acquisition segmentation, cumulative LTV tracking, and 30-minute timeout user clickstream sessionization.
 
-3. **[Wrangling Messy Data: Automated Ingestion & Cleaning Pipeline](https://github.com)**  
+3. **[Wrangling Messy Data: Automated Ingestion & Cleaning Pipeline](https://github.com/novikovtihonn-cyber/wrangling-messy-data-pipeline)**  
    *Python • Pandas • OS • Data Sanitization*  
    Automated recursive parsing (`os.walk`) across nested daily customer folders and built a data sanitization pipeline for dirty telemarketing logs (fixing DD-MM-YYYY date parsing errors, standardizing subscriber IDs, and filtering invalid activations).
 
-4. **[Retail Transactions & Ad-Hoc Anomaly Analysis](https://github.com)**  
+4. **[Retail Transactions & Ad-Hoc Anomaly Analysis](https://github.com/novikovtihonn-cyber/Retail-transactions-and-anomaly-analysis)**  
    *Python • Pandas • Seaborn • Data Debugging*  
    E-commerce transaction cleaning, segmentation of high-frequency buyers (>80th percentile), and ad-hoc investigation of a timestamp aggregation error during an influencer marketing campaign evaluation.
 
-5. **[Peru Taxi Trips: Exploratory Data Analysis & Product Metrics](https://github.com)**  
+5. **[Peru Taxi Trips: Exploratory Data Analysis & Product Metrics](https://github.com/novikovtihonn-cyber/Peru-Taxi-Trips-Data-Analysis)**  
    *Python • Pandas • Matplotlib • Product Metrics*  
    Merged fragmented operational trip logs, evaluated service quality ratings, investigated driver punctuality on pre-booked rides, and analyzed weekly seasonality alongside Monthly Active Users (MAU) growth.
    
