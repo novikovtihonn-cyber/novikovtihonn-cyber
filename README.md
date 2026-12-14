@@ -34,7 +34,7 @@ My previous work experience includes assisting a system administrator and workin
 
 ### 📂 Featured Projects
 
-1. **[Wholesale Audio Equipment Sales: End-to-End Data Analysis]((https://github.com/novikovtihonn-cyber/Retail-transactions-and-anomaly-analysis))**  
+1. **[Wholesale Audio Equipment Sales: End-to-End Data Analysis](https://github.com/novikovtihonn-cyber/Retail-transactions-and-anomaly-analysis)**  
    *Python • Pandas • OS • Seaborn • Business & Financial Metrics*  
    Built an automated multi-directory ETL pipeline, investigated a CRM outage causing a 47% duplicate order surge, converted USD catalog prices into RUB using daily FX rates, audited dead-stock brands, and evaluated sales manager KPIs.
 
